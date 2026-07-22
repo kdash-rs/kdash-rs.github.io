@@ -1,5 +1,5 @@
-# Source: github.com/kdash-rs/kdash@v2.1.0/scripts/install.sh
-# SHA-256 verified by .github/workflows/cd.yml on 2026-07-11.
+# Source: github.com/kdash-rs/kdash@v2.1.1/scripts/install.sh
+# SHA-256 verified by .github/workflows/cd.yml on 2026-07-22.
 #!/bin/sh
 #
 # install.sh — install kdash from GitHub Releases.

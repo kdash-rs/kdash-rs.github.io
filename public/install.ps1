@@ -1,5 +1,5 @@
-# Source: github.com/kdash-rs/kdash@v2.1.0/scripts/install.ps1
-# SHA-256 verified by .github/workflows/cd.yml on 2026-07-11.
+# Source: github.com/kdash-rs/kdash@v2.1.1/scripts/install.ps1
+# SHA-256 verified by .github/workflows/cd.yml on 2026-07-22.
 # install.ps1 — install kdash from GitHub Releases on Windows.
 #
 # Usage:
